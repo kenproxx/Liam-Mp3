@@ -1,0 +1,10 @@
+{
+  "environment": "staging",
+  "apiBaseUrl": "https://api-staging.musicapp.com",
+  "apiKey": "staging_api_key_67890",
+  "enableLogging": true,
+  "features": {
+    "analytics": true,
+    "crashReporting": true
+  }
+}

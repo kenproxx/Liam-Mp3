@@ -1,0 +1,10 @@
+{
+  "environment": "production",
+  "apiBaseUrl": "https://api.musicapp.com",
+  "apiKey": "prod_api_key_abcdef",
+  "enableLogging": false,
+  "features": {
+    "analytics": true,
+    "crashReporting": true
+  }
+}

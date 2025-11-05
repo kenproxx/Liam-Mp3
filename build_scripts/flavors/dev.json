@@ -1,0 +1,10 @@
+{
+  "environment": "development",
+  "apiBaseUrl": "https://api-dev.musicapp.com",
+  "apiKey": "dev_api_key_12345",
+  "enableLogging": true,
+  "features": {
+    "analytics": false,
+    "crashReporting": false
+  }
+}
